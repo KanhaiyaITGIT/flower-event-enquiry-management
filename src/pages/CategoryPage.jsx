@@ -553,7 +553,7 @@ const CategoryPage = () => {
                       {/* Pricing Row */}
                       <div className="flex items-center justify-between mt-auto pt-2 border-t border-app">
                         <div className="flex flex-col">
-                          <a href="tel:9540849659" className="font-bold text-accent text-sm inline-flex items-center gap-1.5"><Phone size={14} className="icon-wiggle" /> Call for Price</a>
+                          <span className="font-bold text-accent text-sm">Price on request</span>
                         </div>
                         
                         {/* Quick Cart Button */}

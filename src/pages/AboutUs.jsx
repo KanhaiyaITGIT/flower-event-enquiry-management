@@ -74,38 +74,38 @@ const values = [
 ];
 
 const milestones = [
-  { year: "2022", title: "Founded", desc: "Started with one van, one vendor, and one promise — flowers that feel personal. A small studio with a big vision.", color: "#e8667a" },
-  { year: "2023", title: "Décor Division Launched", desc: "Wedding and event floristry added. Our first full mandap setup led to 40 bookings in the same month.", color: "#c9a96e" },
-  { year: "2024", title: "Subscription Model", desc: "Weekly fresh flower subscriptions launched. Homes across the city started waking up to new blooms every Monday.", color: "#a78bfa" },
-  { year: "2025", title: "Corporate Gifting", desc: "Bulk and branded floristry for offices, launches, and teams — bringing freshness to the boardroom.", color: "#34d399" },
-  { year: "2026", title: "Design Studio", desc: "Full-service floral design studio opened — from concept mood boards to day-of execution for premium events.", color: "#c9a96e" },
+  { year: "01", title: "Explore Collections", desc: "Browse flower categories and discover different floral arrangements.", color: "#e8667a" },
+  { year: "02", title: "Choose an Occasion", desc: "Explore collections for celebrations, gifting and special moments.", color: "#c9a96e" },
+  { year: "03", title: "Discover Decoration", desc: "View creative ideas for event and wedding decoration.", color: "#a78bfa" },
+  { year: "04", title: "Review Your Selection", desc: "Use the cart interface to review selected items in the demonstration.", color: "#34d399" },
+  { year: "05", title: "Demo Enquiry", desc: "Explore the simulated enquiry confirmation. No real order or payment is processed.", color: "#c9a96e" },
 ];
 
 const team = [
-  { name: "anuj",  role: "Founder & Creative Director", detail: "10+ years in floral design. Every arrangement carries her eye for colour and composition.", initials: "PT", accent: "#e8667a" },
-  { name: "Amit",   role: "Founder & Operations",        detail: "Built the logistics backbone that makes same-day delivery feel effortless.", initials: "AT", accent: "#c9a96e" },
-  { name: "lorem",     role: "Head of Décor",                  detail: "Led 200+ wedding and event setups. She reads a space and sees what it wants to become.", initials: "RS", accent: "#a78bfa" },
-  { name: "Kkkkk",     role: "Supply & Freshness Lead",        detail: "Former horticulturist. He's the reason every petal arrives at peak bloom.", initials: "KM", accent: "#34d399" },
+  { name: "Design Team", role: "Creative Design", detail: "Explore floral arrangements and creative decoration concepts for different occasions.", initials: "DT", accent: "#e8667a" },
+  { name: "Project Team", role: "Application Development", detail: "Designed and developed the web application interface and browsing experience.", initials: "PT", accent: "#c9a96e" },
+  { name: "Décor Concepts", role: "Event Decoration", detail: "A collection of ideas for wedding, celebration and event decoration.", initials: "DC", accent: "#a78bfa" },
+  { name: "Floral Gallery", role: "Visual Collection", detail: "Browse the visual collection of flowers and decoration inspiration.", initials: "FG", accent: "#34d399" },
 ];
 
 const stats = [
-  { value: 500,   suffix: "+",   label: "Events Decorated" },
-  { value: 1200, suffix: "+",   label: "Bouquets Delivered" },
-  { value: 4.9,   suffix: "★",  label: "Average Rating" },
-  { value: 4,     suffix: " yrs", label: "Of Freshness" },
+  { value: 7, suffix: "", label: "Application Pages" },
+  { value: 4, suffix: "", label: "Main Browsing Sections" },
+  { value: 1, suffix: "", label: "Demo Checkout Flow" },
+  { value: 0, suffix: "", label: "Real Payments Processed" },
 ];
 
 const testimonials = [
-  { text: "The flowers arrived hours before the wedding and looked as though they'd just been picked. Every guest commented on them.", name: "Meera S.", occasion: "Wedding client", rating: 5 },
-  { text: "I've tried four florists in two years. BMF is the only one that actually delivers what they show in the photos — every single time.", name: "Rohan K.", occasion: "Monthly subscriber", rating: 5 },
-  { text: "Our office wanted something warm and thoughtful for Diwali gifting. They handled 80 arrangements without a single complaint.", name: "Priya M.", occasion: "Corporate client", rating: 5 },
+  { text: "Explore floral collections through a clean and organised browsing interface.", name: "Project Feature", occasion: "Flower Collections", rating: 5 },
+  { text: "Discover decoration inspiration for different occasions in one place.", name: "Project Feature", occasion: "Event Decoration", rating: 5 },
+  { text: "Review selected items using the demonstration cart and checkout flow.", name: "Project Feature", occasion: "Demo Checkout", rating: 5 },
 ];
 
 const trustBadges = [
-  { icon: Truck,       label: "Same-Day Delivery" },
-  { icon: ShieldCheck, label: "Freshness Guarantee" },
-  { icon: Award,       label: "500+ 5-Star Events" },
-  { icon: Users,       label: "12,000+ Happy Customers" },
+  { icon: Truck,       label: "Responsive Interface" },
+  { icon: ShieldCheck, label: "Flower Collections" },
+  { icon: Award,       label: "Event Decoration Ideas" },
+  { icon: Users,       label: "Demo Enquiry Flow" },
 ];
 
 // ─── Component ────────────────────────────────────
@@ -343,7 +343,7 @@ const AboutUs = () => {
                   color:"#c9a96e",fontSize:"11px",fontWeight:700,
                   letterSpacing:"0.2em",textTransform:"uppercase"
                 }}>
-                  Shivam Florist · Est. 2022
+                  Bloom & Bliss · Flower & Event Décor
                 </span>
               </div>
 
@@ -473,7 +473,7 @@ const AboutUs = () => {
                     "India's flower market wastes nearly 30% of its produce daily. We set out to fix that — and make something beautiful in the process."
                   </p>
                   <p style={{color:"#c9a96e",fontSize:"12px",fontWeight:700,marginTop:"10px",letterSpacing:"0.08em"}}>
-                    — SHIVAM, Founder
+                    — Bloom & Bliss
                   </p>
                 </div>
 
@@ -493,17 +493,17 @@ const AboutUs = () => {
               {/* Right */}
               <div style={{paddingTop:"4px"}}>
                 <p style={{color:"#7a5c4f",fontSize:"1rem",lineHeight:1.8,marginBottom:"18px"}}>
-                  Shivam Florist was started in 2022 by SHIVAM. The idea was disarmingly simple: what if flowers actually arrived the day they were cut, arranged by someone who cared, and delivered like they mattered?
+                  Bloom & Bliss is a web-based flower and event decoration project designed to showcase creative floral arrangements, gifting ideas and celebration décor.
                 </p>
                 <p style={{color:"#7a5c4f",fontSize:"1rem",lineHeight:1.8,marginBottom:"18px"}}>
-                  India's floriculture system is traditionally fragmented and waste-heavy. Most shops work on next-day inventory, not today's farm output. We built the opposite — a demand-first, design-first model that sources every morning and delivers every afternoon.
+                  The application provides a simple browsing experience where visitors can explore flower categories, occasion-based collections and decoration ideas through a responsive interface.
                 </p>
                 <p style={{color:"#7a5c4f",fontSize:"1rem",lineHeight:1.8}}>
-                  What started as a delivery business became a design studio. Today we do everyday gifting, event décor, corporate arrangements, and wedding floristry — all under one roof, all with the same promise: fresh, intentional, on time.
+                  This mini project demonstrates how a digital platform can present floral products and event decoration options in an organised and user-friendly way. Its checkout flow is a demonstration and does not process real payments or orders.
                 </p>
 
                 <div style={{marginTop:"28px",display:"flex",flexWrap:"wrap",gap:"10px"}}>
-                  {["Farm-to-door freshness","Design-led always","India's first farm-direct model"].map((tag,i)=>(
+                  {["Flower Collections","Occasion-Based Browsing","Event Decoration Ideas"].map((tag,i)=>(
                     <span key={i} style={{
                       background:"#fff",border:"1px solid #e8d5c0",
                       color:"#9a6b4b",borderRadius:"18px",
@@ -852,31 +852,15 @@ const AboutUs = () => {
               color:"rgba(255,255,255,0.45)",fontSize:"clamp(0.9rem,2.5vw,1rem)",
               lineHeight:1.75,marginBottom:"36px",maxWidth:"420px",margin:"0 auto 36px"
             }}>
-              Whether it's a single bouquet or a full wedding décor — we'd love to hear about your occasion.
+              Explore the collections and discover decoration ideas for your special occasions.
             </p>
 
             <div className="cta-row">
               <a href="/decor" className="cta-pri" style={{padding:"15px 28px"}}>
                 <Sparkles size={15} className="btn-icon"/> Plan Your Décor
               </a>
-              <a href="https://wa.me/919540849659" target="_blank" rel="noopener noreferrer"
-                className="cta-ghost"
-                style={{
-                  color:"#25d366",padding:"14px 26px",fontSize:"14px",
-                  border:"1px solid rgba(37,211,102,0.3)",
-                  background:"rgba(37,211,102,0.07)"
-                }}
-              >
-                <MessageCircle size={15} className="btn-icon"/> WhatsApp Us
-              </a>
-              <a href="tel:+919540849659"
-                className="cta-ghost"
-                style={{
-                  color:"rgba(255,255,255,0.6)",padding:"14px 24px",fontSize:"14px",
-                  border:"1px solid rgba(255,255,255,0.12)"
-                }}
-              >
-                <Phone size={14} className="btn-icon"/> Call Us
+              <a href="/gallery" className="cta-ghost" style={{padding:"14px 24px",fontSize:"14px"}}>
+                <Sparkles size={15} className="btn-icon"/> Explore Gallery
               </a>
             </div>
 
@@ -884,7 +868,7 @@ const AboutUs = () => {
               color:"rgba(255,255,255,0.2)",fontSize:"12px",
               marginTop:"24px"
             }}>
-              We respond within 10 minutes · Available 9 AM – 9 PM daily
+              Academic mini-project demonstration · No real-world orders or payments are accepted.
             </p>
           </div>
         </section>

@@ -122,52 +122,16 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Column */}
+          {/* Project Information Column */}
           <div>
             <h3 className="text-xs font-bold tracking-widest uppercase text-[#C9A15A] mb-6">
-              Contact Us
+              Project Information
             </h3>
-            <div className="flex flex-col gap-4 font-light text-sm">
-              <motion.a
-                whileHover={{ x: 4 }}
-                href={`tel:${CONTACT_PHONE_1}`}
-                className="text-gray-400 hover:text-[#C9A15A] flex items-center gap-3 transition-all duration-200 py-1"
-              >
-                <span className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 text-base">📞</span> {CONTACT_PHONE_1}
-              </motion.a>
-              <motion.a
-                whileHover={{ x: 4 }}
-                href={`tel:${CONTACT_PHONE_2}`}
-                className="text-gray-400 hover:text-[#C9A15A] flex items-center gap-3 transition-all duration-200 py-1"
-              >
-                <span className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 text-base">📞</span> {CONTACT_PHONE_2}
-              </motion.a>
-              <motion.a
-                whileHover={{ x: 4 }}
-                href={WHATSAPP_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-400 hover:text-[#C9A15A] flex items-center gap-3 transition-all duration-200 py-1"
-              >
-                <span className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 text-base text-emerald-400">
-                  <FaWhatsapp />
-                </span>
-                WhatsApp Support
-              </motion.a>
+            <div className="flex flex-col gap-4 font-light text-sm text-gray-400">
+              <p>Academic Mini Project</p>
+              <p>Flower Collections & Event Decoration</p>
+              <p>Demo interface — no real orders, payments or deliveries.</p>
             </div>
-
-            {/* Same Day Delivery Badge */}
-            <motion.div
-              whileHover={{ scale: 1.02 }}
-              className="mt-6 bg-gradient-to-br from-white/5 to-white/[0.02] border border-[#C9A15A]/20 rounded-xl p-4 max-w-[220px] gold-glow"
-            >
-              <p className="text-[10px] text-[#C9A15A] font-bold tracking-widest uppercase flex items-center gap-2">
-                <span>🚚</span> Same-Day Delivery
-              </p>
-              <p className="text-xs text-gray-400 mt-1 font-light leading-snug">
-                Gurgaon & NCR wide delivery available for orders placed before 4:00 PM.
-              </p>
-            </motion.div>
           </div>
         </div>
       </div>

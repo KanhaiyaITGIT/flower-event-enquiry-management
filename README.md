@@ -1,12 +1,52 @@
-# React + Vite
+# Bloom & Bliss
+## Flower and Event Decoration Enquiry Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An MCA Semester II academic mini-project showcasing a web-based interface for flower collections, occasion-based arrangements and event decoration ideas.
 
-Currently, two official plugins are available:
+## Features
+- Home page with featured flower collections
+- Flower category browsing
+- Occasion-based collections
+- Wedding and event decoration showcase
+- Image gallery
+- About page
+- Cart for reviewing selected items
+- Simulated demo enquiry confirmation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technology Stack
+- React and JavaScript
+- Vite
+- Tailwind CSS
+- Redux Toolkit
+- React Router DOM
+- Framer Motion
+- Lucide React
 
-## Expanding the ESLint configuration
+## Application Routes
+| Page | Route |
+|---|---|
+| Home | `/` |
+| Categories | `/category` |
+| Occasions | `/occasions` |
+| Decoration | `/decor` |
+| About | `/about` |
+| Gallery | `/gallery` |
+| Cart | `/cart` |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+1. Clone the repository.
+2. Install dependencies using `npm install`.
+3. Start development server using `npm run dev`.
+4. Create production build using `npm run build`.
+
+## Project Limitations
+This is a front-end academic demonstration. The checkout/enquiry confirmation is simulated locally. Backend storage, database integration, admin panel, real order processing, online payments, delivery tracking and notifications are not implemented.
+
+## Source Acknowledgement
+This project is an adaptation of the publicly available project by Anand Shakya:
+https://github.com/Anandshakya6398/flower_demo
+
+Selected branding, interface text, demo checkout flow, contact/payment detail cleanup and documentation have been modified for this academic demonstration. Original-source attribution is retained. Third-party code and assets remain subject to their respective rights and licenses.
+
+## Academic Session
+MCA Semester II | 2026–2027

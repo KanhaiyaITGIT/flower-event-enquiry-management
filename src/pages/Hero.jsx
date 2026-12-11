@@ -891,7 +891,7 @@ const Home = () => {
                       </div>
                       <div className="flex items-center gap-2 mt-3">
                         <p className="text-accent font-black text-base">
-                          {item.price === "acceptable" ? <a href="tel:9540849659" className="inline-flex items-center gap-1.5"><Phone size={14} className="icon-wiggle" /> Call for Price</a> : item.price}
+                          {item.price === "acceptable" ? <span className="inline-flex items-center gap-1.5">Price on request</span> : item.price}
                         </p>
                       </div>
 
@@ -1248,7 +1248,7 @@ const Home = () => {
               className="inline-flex items-center gap-2 text-accent font-bold text-sm hover:underline"
             >
               <FaInstagram size={18} />
-              @ShivamFlorist
+              @BloomAndBlissDemo
             </motion.a>
           </div>
 

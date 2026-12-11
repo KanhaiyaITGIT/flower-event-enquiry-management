@@ -325,10 +325,10 @@ const DecorPage = () => {
                 <span className="italic font-medium font-serif-display text-[#c9a96e]">deserves to bloom.</span>
               </h2>
               <p className="text-gray-500 text-sm leading-relaxed mt-6 font-light font-inter">
-                At Shivam Florist, we design environments that reflect your feelings. We start with a consultation, examine your venue to optimize styling, and craft a cohesive bloom composition, custom color palette, and detail list.
+                Bloom & Bliss is a demonstration project showcasing floral arrangements and creative decoration concepts for celebrations and special occasions.
               </p>
               <p className="text-gray-500 text-sm leading-relaxed mt-4 font-light font-inter">
-                Whether it's a corporate gala backdrop, an intimate backyard birthday party, or a wedding varmala stage decoration, we guarantee unmatched freshness and flawless styling execution.
+                Explore the decoration concepts and visual collections available in this academic mini-project.
               </p>
               
               <div className="flex gap-4 flex-wrap mt-8">

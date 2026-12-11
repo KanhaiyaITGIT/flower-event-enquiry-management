@@ -563,7 +563,7 @@ const OccasionsPage = () => {
                     <span className="text-[10px] text-gray-500 font-bold font-inter mt-0.5">{item.rating}</span>
                   </div>
                   <div className="flex items-center justify-between mt-auto">
-                    <a href="tel:9540849659" className="font-bold text-[#D6537A] text-sm inline-flex items-center gap-1.5"><Phone size={14} className="icon-wiggle" /> Call for Price</a>
+                    <span className="font-bold text-[#D6537A] text-sm">Price on request</span>
                     <button
                       onClick={(e) => {
                         e.stopPropagation();
